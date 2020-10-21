@@ -1,8 +1,8 @@
 Welcome to the Unity-2D-Survival wiki!
 
 20-10-21
-게임 이름: Over the night
-구상: ..
+게임 이름: Over the night<br>
+구상: <br>
 각 두 여개의 스킬을 가진 플레이어들. 
 저택 곳곳에 숨겨진 물건? 
 물건 8개 (물건 미정, 오컬트 적인?)
